@@ -13,8 +13,8 @@ I create these folders: share\raw\sound\aliases\
 and I create a file user_aliases.csv
 
 inside this file I will add these lines:
-# Hello :)
-# ToWolf
+'# Hello :)'                                                      
+'# ToWolf'                                                      
 
 These lines will be added to the file (at the end of the file) when importing the script.
 
